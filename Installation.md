@@ -96,6 +96,8 @@ If Mono or XQuartz is missing, YAEC shows an alert and opens the download page. 
 
 Data folder: `~/Library/Application Support/YAEC/data`.
 
+From **1.9.16** `YAEC.app` contains its own libgdiplus built with X11 (Intel and Apple Silicon, also with Mono under Rosetta): Mono's libgdiplus for the Mac cannot draw in XQuartz windows and YAEC stopped with *GdipCreateFromXDrawable_linux*. The macOS version was developed with the help of **Randolf DL6KAI**, whose tests and logs found both problems (see [Credits and thanks](Credits-and-Thanks)).
+
 ## Checking the downloaded files (SHA-256)
 
 Each release has `SHA256SUMS.txt` with the SHA-256 fingerprint of every package. Compare it with the fingerprint of the file you downloaded:
