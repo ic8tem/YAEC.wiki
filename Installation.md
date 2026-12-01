@@ -88,6 +88,16 @@ Data folder: `~/.local/share/YAEC/data`.
 
 ## macOS (experimental)
 
+**Easiest way (from 1.9.18): one Terminal command.** Open *Terminal*, paste this line and press Enter:
+
+```
+curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash
+```
+
+It installs Mono, XQuartz and, if needed, Rosetta (it asks for your Mac password, which is not shown while you type), downloads the latest YAEC, checks its SHA-256, puts it in **Applications** without the Gatekeeper block and starts it. From then on the launcher of `YAEC.app` updates YAEC by itself once a day (and at every start after a failed one), before Mono starts, so a fix reaches you even if the installed version does not start. If YAEC stops at startup, a window offers **Send on GitHub** / **Send by e-mail**: the report (end of `mono-log.txt` and `errori.txt`, macOS, Mono and XQuartz versions) opens for you to read before sending, and your user name is removed. `YAEC_NO_UPDATE=1` turns the launcher update off.
+
+**By hand:**
+
 1. Install **Mono for macOS** ([mono-project.com](https://www.mono-project.com/download/stable/) or the *Framework Mono* package from WineHQ) and **XQuartz** ([xquartz.org](https://www.xquartz.org)). On macOS the Windows Forms window of Mono is drawn through X11, which is why XQuartz is needed.
 2. Open `YAEC-x.y-mac-apple-silicon.dmg` (Apple Silicon) / `YAEC-x.y-mac-intel.dmg` (Intel) and drag YAEC into **Applications**; or extract `YAEC.app` from `YAEC-x.y-mac-apple-silicon-app.zip` / `YAEC-x.y-mac-intel-app.zip`.
 3. The first time, **right-click YAEC → Open** (the app is not signed by Apple).
