@@ -7,7 +7,6 @@ The **Credits and thanks** group of the program has three tabs: **ABOUT & CREDIT
 - **IZ0JNY Ivan** – for the patronage of the **ARI "Valle del Liri" Section (03-04)**; YAEC is published under the patronage of the Section and uses its logo.
 - **Beta testers:** IZ7NLJ Fabio, I2NOY Maurizio, IK4GNG Gilberto.
 - **Robert HA5OLA** – for the development news on the frequencies above 432 MHz.
-- **Randolf DL6KAI** – for his help in developing the macOS version: his tests and logs on the Mac made it possible to find and fix the XQuartz library path (1.9.14) and to bundle a libgdiplus with X11 in YAEC.app (1.9.16).
 - **Relu NJ9R** – for the encouragement not to give up, and for *"2M EME the easy way"*, whose advice is in the theory manual.
 - **Giorgio IK1UWL**, Italian EME pioneer – a thought and a memory.
 - **All the authors of articles and of hardware or software products** commonly found in the stations of EME operators all over the world. In the program each callsign has a tooltip with the works and where they are cited in the manual.
